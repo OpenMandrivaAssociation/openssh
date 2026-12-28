@@ -9,7 +9,7 @@
 
 Summary:	OpenSSH free Secure Shell (SSH) implementation
 Name:		openssh
-Version:	10.6p2
+Version:	10.7p1
 Release:	1
 License:	BSD
 Group:		Networking/Remote access
